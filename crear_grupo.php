@@ -6,7 +6,7 @@ $password = "";
 $base_datos = "nexumbra";
 
 // 2. Crear la conexión con la base de datos
-$conexion = new mysqli($servidor, $usuario, $password, $base_datos, 3096);
+include 'conexion.php';
 
 // Verificar si la conexión falló
 if ($conexion->connect_error) {

@@ -1,5 +1,5 @@
 <?php
-$conn = new mysqli('localhost', 'root', '', 'nexumbra', 3096);
+include 'conexion.php';
 
 if ($conn->connect_error) {
     die("<p style='color: #ef4444;'>Error de conexión: " . $conn->connect_error . "</p>");

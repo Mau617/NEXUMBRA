@@ -1,6 +1,6 @@
 <?php
 // Conexión limpia (puerto 3096)
-$conn = new mysqli('localhost', 'root', '', 'nexumbra', 3096);
+include 'conexion.php';
 
 if ($conn->connect_error) {
     die("<p style='color: #ef4444; font-size: 12px;'>Error</p>");
