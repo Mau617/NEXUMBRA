@@ -5,3 +5,4 @@ Thumbs.db
 # Ignorar respaldos temporales o configuraciones locales de XAMPP si las hubiera
 *.log
 config.local.php
+.env
